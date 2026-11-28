@@ -31,15 +31,15 @@ The pipeline runs in two complementary stages:
 
 - **OpenCV Defect Localization (Before vs. After):**
 
-  [outputs/opencv_defect_3.png]
+  ![OpenCV Defect Detection](outputs/opencv_defect_3.png)
 
 - **OpenCV Clean Surface Check (`PASS`):**
 
-  [outputs/opencv_good_1.png]
+  ![OpenCV Good Surface](outputs/opencv_good_1.png)
 
 - **ResNet18 Anomaly Score Comparison:**
 
-  [outputs/dl_anomaly_scores.png]
+  ![ResNet18 Anomaly Scores](outputs/dl_anomaly_scores.png)
 ---
 
 ## Project Structure
