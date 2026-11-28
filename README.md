@@ -28,17 +28,18 @@ The pipeline runs in two complementary stages:
 | **ResNet18 Anomaly Score** | `0.0108` – `0.0273` | `0.2483` – `0.3703` |
 
 ### Sample Outputs
-*(Update or add screenshot paths below if you rename files in `outputs/`)*
 
 - **OpenCV Defect Localization (Before vs. After):**
+
   [outputs/opencv_defect_3.png]
 
 - **OpenCV Clean Surface Check (`PASS`):**
+
   [outputs/opencv_good_1.png]
 
 - **ResNet18 Anomaly Score Comparison:**
-  [outputs/dl_anomaly_scores.png]
 
+  [outputs/dl_anomaly_scores.png]
 ---
 
 ## Project Structure
